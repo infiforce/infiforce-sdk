@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "infiforce-sdk"
+version = "0.1.0"
+description = "Infiforce AD01/AD02 Robot SDK"
+
+# 依赖项
+dependencies = [
+    "websockets",
+]
+
+[tool.setuptools.packages.find]
+# 核心配置：只包含 SDK 目录，排除其他目录
+include = ["infiforce_sdk*"]
+exclude = ["tutorial*", "urdf*", "simulation*"]

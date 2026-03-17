@@ -1,0 +1,3 @@
+[submodule "urdf-assets"]
+	path = urdf-assets
+	url = git@github.com:infiforce/urdf-assets.git
